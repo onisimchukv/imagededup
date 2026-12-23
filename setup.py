@@ -35,7 +35,7 @@ setup(
         'scipy==1.2.1',
         'tensorflow==2.0.0',
         'tqdm==4.35.0',
-        'scikit-learn==0.21.2',
+        'scikit-learn==1.5.0',
         'matplotlib==3.1.1',
     ],
     extras_require={
