@@ -34,7 +34,7 @@ setup(
         'PyWavelets==1.0.3',
         'scipy==1.2.1',
         'tensorflow==2.0.0',
-        'tqdm==4.35.0',
+        'tqdm==4.66.3',
         'scikit-learn==0.21.2',
         'matplotlib==3.1.1',
     ],
